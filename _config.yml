@@ -24,12 +24,6 @@ links:
   github: ""
   bluesky: ""
 
-{% if site.author.email != "" %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
-        {% if site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}">Google Scholar</a>{% endif %}
-        {% if site.links.orcid != "" %}<a href="{{ site.links.orcid }}">ORCID</a>{% endif %}
-        {% if site.links.github != "" %}<a href="{{ site.links.github }}">GitHub</a>{% endif %}
-        {% if site.links.bluesky != "" %}<a href="{{ site.links.bluesky }}">Bluesky</a>{% endif %}
-
 # Top navigation, in order
 nav:
   - title: Research
