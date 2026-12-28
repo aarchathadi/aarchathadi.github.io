@@ -12,7 +12,7 @@ author:
   department: "Department of Biological Sciences"
   institution: "University at Buffalo"
   email: "athadi@buffalo.edu"
-  photo: "AT_photoheadshot.jpg"      # replace with /assets/img/profile.jpg
+  photo: "/AT_photoheadshot.jpg"      # replace with /assets/img/profile.jpg
   # The exact way your name appears in author lists.
   # Every occurrence gets bolded on the Publications page.
   pub_name: "Thadi, A."
