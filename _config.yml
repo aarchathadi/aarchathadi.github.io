@@ -21,6 +21,14 @@ author:
 links:
   google_scholar: "https://scholar.google.com/citations?hl=en&user=_QDYxwQAAAAJ&authuser=1"                    # https://scholar.google.com/citations?user=XXXX
   orcid: "https://orcid.org/0009-0000-0442-0027"                             # https://orcid.org/0000-0000-0000-0000
+  github: ""
+  bluesky: ""
+
+{% if site.author.email != "" %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+        {% if site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}">Google Scholar</a>{% endif %}
+        {% if site.links.orcid != "" %}<a href="{{ site.links.orcid }}">ORCID</a>{% endif %}
+        {% if site.links.github != "" %}<a href="{{ site.links.github }}">GitHub</a>{% endif %}
+        {% if site.links.bluesky != "" %}<a href="{{ site.links.bluesky }}">Bluesky</a>{% endif %}
 
 # Top navigation, in order
 nav:
