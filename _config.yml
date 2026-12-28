@@ -12,18 +12,15 @@ author:
   department: "Department of Biological Sciences"
   institution: "University at Buffalo"
   email: "athadi@buffalo.edu"
-  photo: "/assets/img/profile.svg"      # replace with /assets/img/profile.jpg
+  photo: "/assets/img/AT_photoheadshot.jpg"      # replace with /assets/img/profile.jpg
   # The exact way your name appears in author lists.
   # Every occurrence gets bolded on the Publications page.
   pub_name: "Thadi, A."
 
 # Links in the footer and on the Contact page. Leave any of them "" to hide it.
 links:
-  google_scholar: ""                    # https://scholar.google.com/citations?user=XXXX
-  orcid: ""                             # https://orcid.org/0000-0000-0000-0000
-  researchgate: ""
-  github: ""
-  bluesky: ""                           # https://bsky.app/profile/you.bsky.social
+  google_scholar: "https://scholar.google.com/citations?hl=en&user=_QDYxwQAAAAJ&authuser=1"                    # https://scholar.google.com/citations?user=XXXX
+  orcid: "https://orcid.org/0009-0000-0442-0027"                             # https://orcid.org/0000-0000-0000-0000
   linkedin: ""
 
 # Top navigation, in order
